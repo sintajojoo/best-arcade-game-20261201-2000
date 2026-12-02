@@ -1,0 +1,1 @@
+[{"name":"1-cover.jpg","pick":"dense","query":"?shot=play&seed=7","seeds":[7,13,21,42,3,9,17,27]},{"name":"2-wave.jpg","pick":"dense","query":"?shot=wave&seed=11","seeds":[11,5,19,23,31,8]},{"name":"3-over.jpg","pick":"score","query":"?shot=over&seed=3","seeds":[3,7,13,21]},{"name":"4-title.jpg","pick":"first","query":"?shot=title&seed=5"}]
